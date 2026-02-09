@@ -47,6 +47,7 @@
             btnNoleggi.TabIndex = 0;
             btnNoleggi.Text = "Noleggi";
             btnNoleggi.UseVisualStyleBackColor = true;
+            btnNoleggi.Click += btnNoleggi_Click;
             // 
             // btnClienti
             // 
@@ -68,6 +69,7 @@
             // 
             // listBox1
             // 
+            listBox1.Anchor = AnchorStyles.None;
             listBox1.FormattingEnabled = true;
             listBox1.ItemHeight = 15;
             listBox1.Location = new Point(206, 9);
@@ -101,6 +103,7 @@
             btnCliente2.TabIndex = 6;
             btnCliente2.Text = "Clienti";
             btnCliente2.UseVisualStyleBackColor = true;
+            btnCliente2.Click += btnCliente2_Click;
             // 
             // btnNoleggio2
             // 

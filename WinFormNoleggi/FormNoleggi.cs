@@ -17,7 +17,7 @@ namespace WinFormNoleggi
         public FormNoleggi()
         {
             InitializeComponent();
-            
+
         }
         private void btnAggiungi_Click(object sender, EventArgs e)
         {
@@ -53,6 +53,16 @@ namespace WinFormNoleggi
         private void FormNoleggi_Load(object sender, EventArgs e)
         {
             aggiornaNoleggi();
+        }
+
+        private void btnRimuovi_Click(object sender, EventArgs e)
+        {
+            if(listBox1.SelectedIndex >= 0)
+            {
+                Form1.noleggi.Remove(Form1.noleggi[listBox1.SelectedIndex]);
+                listBox1.Items.Remove(listBox1.SelectedIndex);
+                aggiornaNoleggi();
+            }
         }
     }
 }

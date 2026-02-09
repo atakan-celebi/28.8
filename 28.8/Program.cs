@@ -58,7 +58,7 @@ internal class Program
                     bool riuscito = false;
                     foreach (var noleggo in noleggi)
                     {
-                        if(id == noleggo.idUnivoco)
+                        if(/*id == noleggo.idUnivoco*/ noleggo.idUnivoco.Contains(id))
                         {
                             noleggi.Remove(noleggo);
                             Console.WriteLine("Noleggio rimosso");

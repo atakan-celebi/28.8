@@ -63,6 +63,7 @@
             btnRimuovi.TabIndex = 1;
             btnRimuovi.Text = "Rimuovi";
             btnRimuovi.UseVisualStyleBackColor = true;
+            btnRimuovi.Click += btnRimuovi_Click;
             // 
             // listBox1
             // 

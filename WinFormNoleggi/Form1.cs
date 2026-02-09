@@ -39,5 +39,20 @@ namespace WinFormNoleggi
         {
 
         }
+
+        private void btnNoleggi_Click(object sender, EventArgs e)
+        {
+            listBox1.Items.Clear();
+            foreach (var noleggio in Form1.noleggi)
+            {
+                listBox1.Items.Add(noleggio);
+            }
+        }
+
+        private void btnCliente2_Click(object sender, EventArgs e)
+        {
+            FormClienti clienteform = new FormClienti();
+            clienteform.Show();
+        }
     }
 }
